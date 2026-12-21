@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://media.giphy.com/media/gQaNCRjXo8SeCygMjO/giphy.gif" width="100%" alt="Vinland Saga animation" />
+<img src="https://giphy.com/gifs/vinland-saga-wectie-wectiee-qTELhZuDdRSLIVkhQt" />
 
 # Sandeep Khatri
 
