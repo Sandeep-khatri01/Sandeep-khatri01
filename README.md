@@ -11,11 +11,8 @@
 # About Me 💬
 
 <p align="center">
-  <img src="./about-board.svg" width="100%" alt="CSE student at Amity University Jaipur, 5th semester. Learning Machine Learning, Python, DSA in C++ and Cloud Computing. Exploring AI/ML and MLOps. Python and ML internships. Open to SDE and AI/ML internships." />
-</p>
-
-<p align="center">
-  <img src="https://media1.tenor.com/m/zf12czgcRHYAAAAC/choso-spin.gif" width="250" alt="Choso spinning GIF" />
+  <img src="./about-board.svg" width="62%" alt="CSE student at Amity University Jaipur, 5th semester. Learning Machine Learning, Python, DSA in C++ and Cloud Computing. Exploring AI/ML and MLOps. Python and ML internships. Open to SDE and AI/ML internships." />
+  <img src="https://media1.tenor.com/m/zf12czgcRHYAAAAC/choso-spin.gif" width="35%" alt="Choso spinning GIF" />
 </p>
 
 # Languages & Tools 🛠️
